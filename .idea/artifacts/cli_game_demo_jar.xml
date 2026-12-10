@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="cli-game-demo:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/cli_game_demo_jar</output-path>
+    <root id="archive" name="cli-game-demo.jar">
+      <element id="module-output" name="cli-game-demo" />
+    </root>
+  </artifact>
+</component>
