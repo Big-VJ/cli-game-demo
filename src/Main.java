@@ -127,7 +127,7 @@ public class Main {
                 System.out.print(".");
                 Thread.sleep(200);
             }
-            if (batchID.contains(batchInput)) {
+            if (batchInput.contains("1998")){
                 System.out.println("\nSuccessful Verification.");
                 System.out.println("OVERRIDE ACCEPTED. Airlock cycles silently with zero bio-alerts.");
                 System.out.println("Asset Seized: Unencrypted offshore patent royalties downloaded (+$0.50B).");
