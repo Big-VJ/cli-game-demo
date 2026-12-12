@@ -162,7 +162,42 @@ public class Main {
                 System.out.print(d3.charAt(i));
                 Thread.sleep(20);
             }
+            System.out.println("\n");
             Thread.sleep(1500);
+            System.out.println("                                                                          &&@&&&                                                                      \n" +
+                    "                                                                      #BBB####BBB&&                                                                   \n" +
+                    "                                                                   &&BGBBBGBB##BB#B##&BGB##                                                           \n" +
+                    "                                                              #BB##BGBPGB#BB#&BBBB#&#&#G5GGB                                                          \n" +
+                    "                                                            BGG#&#BGGPG###BBBB#B##B##&BBB#GP&                                                         \n" +
+                    "                                                           #PB##&BJBGPB##BB##BB#B#BB####BBGPG&                                                        \n" +
+                    "                                                      &   #GB##&BBPPPPGG##BB######BGBB###BBBBP#                                                       \n" +
+                    "                                                   &BGBBBPY5##B##P5P5YP5BBBB#####B#########B#G&                                                       \n" +
+                    "                                                  &GG& #P#G5PB#GGPPGP5P5BBBG&###BGBPGBBGGB&#B#B&&&                                                    \n" +
+                    "                                                 &GB&  5P#&PP5#BGYYGG555BGB##&#BB#GGPGGBG##B&&###BGB&                                                 \n" +
+                    "                                                &PB    GJ5G5PPPPPPP5GPP5PP###BBGGGBP5PG&&##PBP###&#GB&                                                \n" +
+                    "                                                GG     &PG5YYP5YYPGPP5Y5PPBBGGBG5PPY55GBPGGBBB#&#&&##                                                 \n" +
+                    "                                               #P&   &#GYP5PGYYJ?Y5Y5YPPGGPPPGGGGGBGGB##GBPBBBBB&&###B&                                               \n" +
+                    "                                               BB  &BBB5YJYGPGBBPJJYYYPGBG5PYP55PB##&#&#&#PBBGGB###&#BBBB#&                                           \n" +
+                    "                                               G& #GPG#BGGGBGB#& #J55PPYP5GP5PPPPBB#&&##&&#BGPPG##B#G5GBB#G&                                          \n" +
+                    "                                               GBGGP#&&&GG#&###&#GYYGBBGBPBGP5PPPGP#&&&##  &#BB#GPPGGPGGBB#B#&&                                       \n" +
+                    "                                              #PGBPB&###GGB&B#&BPB&PP555GBGG5PGBGBB#&#GGG    &&&GBGP#G5BB##BB#B&                                      \n" +
+                    "                                          ###BBBGBPG&###&#####&&&&#BPP55PGG5PG##G#BGB#BG#  && & &#G5PBPPB#GB###                                       \n" +
+                    "                                    &###BPPGGPP##&B5#   ##&   &&#B55GBGGGBGPGGGGGGGGP#&#&  &      BP5PGPGBBB###                                       \n" +
+                    "                                 &#GGB5YY5GYYGPPG###&   GB&  GB###GBBGGGGGP5PPP5Y5G#BB&&&&&        #GPPGPG#####                                       \n" +
+                    "                                 #&  #5PPY#GYG#G# BG   &P# &5P5BBBGGPPGPPGB#GG5P5JJGB####&&        &##BGBB#####                                       \n" +
+                    "                                    BB&BPP55GG& & &&    ##&G5555PBGPPG####&  &G5GB5P#GB&#       &##BBB&&&&&&&##&                                      \n" +
+                    "                                   B#  #& GB&&            GGPYJYPB##&          B555B#BB&&      G5G#B#BB&#&&&&&&&                                      \n" +
+                    "                                          &B#             5PGGGBB##&           &YY5PGB&&&&&  &GGB&  &#BPG###&#&                                       \n" +
+                    "                                                          #GBBBBPPB&            &P55P#&&&&#& &&        GGBB&&&&&                                      \n" +
+                    "                                                           &BBB#B#&              GGBBB&#&&&&          &BG#&& #&&                                      \n" +
+                    "                                                           #GGB###&              #BG#GB##&&         &BGG&&#&&#&&                                      \n" +
+                    "                                                        &#BBB######&               ##GG#&&&&        ##&###B##&                                        \n" +
+                    "                                                      #BBBB####&&&&                 GBGG&&&&&         &BB##&                                          \n" +
+                    "                                                      &&###&&&                     &BBB####&&                                                         \n" +
+                    "                                                                                    #GB&B#&&#&                                                        \n" +
+                    "                                                                                   &GB#&#B&#&&&                                                       \n" +
+                    "                                                                                    BB#@@#&&&&                                                        \n" +
+                    "                                                                                     &&@                                                               ");
 
             System.out.print("\nChoose your play — type CRYO (Rupture Pipe) or STEALTH (Ventilation Shaft): ");
             String atriumChoice = input.nextLine().trim().toLowerCase();
@@ -367,13 +402,36 @@ public class Main {
             System.out.println("====================================================================================================================");
             System.out.print("\nInitiate another orbital audit? (yes/no): ");
             String replay = input.nextLine().trim().toLowerCase();
-            if (!replay.equals("yes") && !replay.equals("y")) {
+            if (replay.equals("yes") || replay.equals("y")) {
                 for (int i = 0; i < 3; i++) {
                     Thread.sleep(500);
                     System.out.print(".");
                     Thread.sleep(200);
                 }
                 System.out.println("\n\n");
+                System.out.println("Rebooting");
+                for (int i = 0; i < 3; i++) {
+                    Thread.sleep(500);
+                    System.out.print(".");
+                    Thread.sleep(200);
+                }
+                isWinning = true;
+            } else if (replay.equals("no") || replay.equals("n")) {
+                for (int i = 0; i < 3; i++) {
+                    Thread.sleep(500);
+                    System.out.print(".");
+                    Thread.sleep(200);
+                }
+                System.out.println("\n\nThank you for Playing!");
+                isWinning = false;
+            }
+            else{
+                for (int i = 0; i < 3; i++) {
+                    Thread.sleep(500);
+                    System.out.print(".");
+                    Thread.sleep(200);
+                }
+                System.out.println("\nWhatcha typin' bro?\nAnyways ending, see ya.");
                 isWinning = false;
             }
         }
